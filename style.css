@@ -1,0 +1,607 @@
+* {
+      margin: 0;
+      padding: 0;
+      color: white;
+      font-family: "Montserrat", sans-serif;
+
+}
+
+body {
+      overflow: hidden;
+      background-color: black;
+}
+
+.main {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      padding: 2px;
+}
+
+.nav-bar {
+      background-color: red;
+      height: 60px;
+      position: fixed;
+      top: 0px;
+      width: 100%;
+      z-index: 1;
+}
+
+.main .middle {
+      display: flex;
+      flex: 1;
+      border-radius: 1rem;
+      gap: 5px;
+      margin-top: 3.625rem;
+      margin-bottom: 3.75rem;
+      padding: 0.2rem 0;
+      background-color: black;
+}
+
+.side-bar {
+      background-color: #121212a4;
+      width: 418px;
+      border-radius: 1rem;
+      position: fixed;
+}
+
+.main-content {
+      flex: 1;
+      border-radius: 1rem;
+      overflow-y: auto;
+      margin-left: 427px;
+      height: calc(100vh - 80px);
+      background-color: #121212a4;
+
+}
+
+.music-player {
+      height: 60px;
+      background-color: yellowgreen;
+      position: fixed;
+      bottom: 0.5rem;
+
+      border-radius: 1rem;
+      width: 98%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      line-height: 1.5rem;
+      padding: 1rem;
+      background: linear-gradient(to right, #af2896, #509bf5);
+}
+
+.lib-head {
+      display: flex;
+      justify-content: space-between;
+      padding: 1rem 1rem 0.75rem;
+      padding: 1rem 1.25rem;
+
+}
+
+.lib-heading {
+      font-size: 1.2rem;
+}
+
+.lib-head-div2 {
+      display: flex;
+      background-color: #1f1f1f;
+      justify-content: space-evenly;
+      align-items: center;
+      padding: 0.5rem 1rem;
+      gap: 0.4rem;
+      border: none;
+      opacity: 0.8;
+      border-radius: 1rem;
+}
+
+.lib-head-div2 i :hover {
+      opacity: 1;
+}
+
+.lib-head-div2:hover {
+      opacity: 1;
+      cursor: pointer;
+      transform: scale(1.01);
+}
+
+#lib-head-icon {
+      font-size: 1.2rem;
+}
+
+#lib-head-button {
+      font-size: 0.9rem;
+      border: none;
+      font-weight: 500;
+      opacity: 1;
+}
+
+
+
+.section {
+      padding: 0 0.5rem 0.5rem;
+}
+
+.section-box {
+      height: 6.5rem;
+      margin: 0.5rem 0rem;
+      padding: 1rem 1.25rem;
+      background-color: #1f1f1f;
+      line-height: 1.8rem;
+      border-radius: 1rem;
+
+}
+
+.section-box .para1 {
+      font-weight: 500;
+      font-size: 1rem;
+}
+
+.section-box-btn {
+      padding: 0.25rem 1rem;
+      height: 2rem;
+      border-radius: 1rem;
+      border: none;
+      color: black;
+      font-weight: 700;
+      margin-top: 0.5rem;
+      background-color: white;
+
+}
+
+.section-box-btn:hover {
+      transform: scale(1.02);
+      cursor: pointer;
+}
+
+.lib-footer {
+      height: 21.3rem;
+      margin: 0 0.5rem;
+      border-radius: 1rem;
+}
+
+.lib-footer-main-div {
+      margin: 2rem 0;
+      padding: 0 1.5rem;
+      height: 5rem;
+      position: relative;
+}
+
+.lib-footer-content {
+      height: 3.125rem;
+}
+
+.lib-footer-content span {
+      color: #b3b3b3;
+      font-size: 0.75rem;
+}
+
+.lib-footer-cookie {
+      position: absolute;
+      bottom: 0;
+      font-weight: 600;
+}
+
+.lib-footer-cookie:hover {
+      text-decoration: underline;
+      cursor: pointer;
+}
+
+.lib-footer-btn {
+      padding: 0 1.5rem;
+
+}
+
+.lib-footer-btn i {
+      font-size: 1rem;
+      font-weight: 800;
+
+}
+
+.lib-footer-btn span {
+      font-size: 1rem;
+      font-weight: 800;
+      margin-left: 0.5rem;
+
+}
+
+.lib-footer-btn button {
+      border: none;
+      background-color: black;
+      padding: 0.5rem 1rem 0.5rem 1rem;
+      border-radius: 1rem;
+      border: 1px solid #b3b3b3;
+      opacity: 0.8;
+}
+
+.lib-footer-btn button:hover {
+      transform: scale(1.02);
+      opacity: 1;
+      cursor: pointer;
+}
+
+.lib-footer-div {
+      margin-top: 7rem;
+}
+
+.nav-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: black;
+}
+
+.nav-bar-dowload {
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+}
+
+.nav-home-icon {
+      font-size: 2rem;
+      color: white;
+
+}
+
+.nav-house-icon {
+      height: 3rem;
+      width: 3rem;
+      background-color: #1f1f1f;
+      border-radius: 50%;
+      display: inline-block;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-left: 32%;
+      opacity: 0.8;
+}
+
+
+.nav-house-icon:hover {
+      opacity: 1;
+      cursor: pointer;
+      transform: scale(1.02);
+}
+
+.nav-home-icon {
+      display: flex;
+}
+
+.nav-bar-input {
+      display: flex;
+      align-items: center;
+      width: 20rem;
+      background-color: #1f1f1f;
+      padding: 0.75rem 6rem 0.75rem 3rem;
+      position: relative;
+      border-radius: 2rem;
+      margin-right: 5rem;
+      border: 1px solid transparent;
+}
+
+#search-icon {
+      position: absolute;
+      left: 38%;
+      z-index: 1;
+}
+
+.nav-bar-input:has(#input-el:focus) {
+      border: 2px solid white;
+}
+
+.nav-bar-input>i {
+      position: absolute;
+      left: 1rem;
+}
+
+.nav-bar-store {
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+}
+
+.nav-bar-store {
+      position: absolute;
+      right: 1rem;
+      font-size: 1.5rem;
+}
+
+.nav-bar-store i {
+      color: white;
+      opacity: 0.8;
+}
+
+.nav-bar-store i:hover {
+      opacity: 1;
+      cursor: pointer;
+      transform: scale(1.02);
+}
+
+.nav-bar-input-font-size {
+      font-size: 1.5rem;
+}
+
+#input-el {
+      width: 16rem;
+      font-size: 1rem;
+      background-color: #1f1f1f;
+      text-decoration: none;
+      border: none;
+      outline: none;
+      margin-left: 1.5rem;
+}
+
+#input-el:focus {
+      border: transparent;
+}
+
+
+#nav-bar-dowload {
+      background-color: black;
+      color: black;
+      display: flex;
+      justify-content: space-between;
+      height: 100%;
+      width: 40rem;
+      align-items: center;
+}
+
+.nav-btn {
+      padding: 0.5rem 0;
+      font-size: 1rem;
+      border: none;
+}
+
+.clr {
+      background-color: black;
+}
+
+.nav-bar-dowload-btn {
+      font-size: 0.9rem;
+      border: none;
+      margin-left: 1rem;
+}
+
+.nav-bar-login-btn {
+      border-radius: 2rem;
+      padding: 1rem 2rem;
+      background-color: white;
+      color: black;
+      font-size: 1rem;
+      font-weight: bold;
+      margin-left: 0.5rem;
+}
+
+.nav-bar-login-btn:hover {
+      cursor: pointer;
+      background-color: rgba(248, 248, 255, 0.801);
+      transform: scale(1.02);
+}
+
+.line {
+      margin-left: 1rem;
+      font-size: 2rem;
+}
+
+.nav-home-icon img {
+      color: white;
+}
+
+.clr:hover {
+      cursor: pointer;
+      font-weight: bold;
+}
+
+.card-container {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+}
+
+.card-container::-webkit-scrollbar {
+      display: none;
+}
+
+.card {
+      height: 300px;
+      width: 200px;
+      padding: 1rem;
+      border-radius: 1rem;
+      margin-left: 0.5rem;
+      position: relative;
+      flex: 0 0 auto;
+}
+
+.card:hover {
+      background-color: #1f1f1f;
+      cursor: pointer;
+}
+
+.card p {
+      margin-top: 0.5rem;
+}
+
+.card .card-para1 {
+      font-weight: bold;
+}
+
+.card .card-para2 {
+      opacity: 0.8;
+}
+
+.card img {
+      height: 200px;
+      width: 100%;
+      border-radius: 1rem;
+      background-size: cover;
+}
+
+.main-heading {
+      margin: 0.5rem 0 1rem 0;
+      font-size: 1.5rem;
+}
+
+.main-heading:hover {
+      cursor: pointer;
+      text-decoration: underline;
+}
+
+.middle .main-content {
+      padding: 1rem;
+}
+
+.artist-image {
+      width: 200px;
+      height: 200px;
+      border-radius: 50% !important;
+      object-fit: cover;
+}
+
+@media (max-width:1070px) {
+
+      .nav-bar {
+            justify-content: flex-start;
+            gap: 1rem;
+            padding-left: 1rem;
+      }
+
+      .nav-bar-input {
+            display: none;
+      }
+
+      .nav-house-icon {
+            position: static;
+            margin-left: 0;
+      }
+
+      #search-icon {
+            position: static;
+            margin-left: 0;
+      }
+}
+
+@media (max-width:860px) {
+      #nbb {
+            display: none;
+      }
+
+      .line {
+            display: none;
+      }
+}
+
+.main-content-line {
+      display: flex;
+      justify-content: space-between;
+      padding: 4rem 0 2rem 0;
+
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-left: none;
+      border-right: none;
+      margin-top: 7rem;
+}
+
+.main-conter-footer-box {
+      height: 15rem;
+      width: 12rem;
+
+      line-height: 2rem;
+}
+
+.main-conter-footer-box p {
+      font-size: 1rem;
+}
+
+.main-conter-footer-box p a {
+      text-decoration: none;
+}
+
+.main-conter-footer-box p a:hover {
+      cursor: pointer;
+      text-decoration: underline;
+}
+
+.main-content-bottom {
+      height: 8rem;
+      line-height: 8rem;
+      font-size: 1rem;
+      opacity: 0.8;
+      margin-bottom: 6rem;
+}
+
+
+
+.social-media-circe {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 3rem;
+      width: 3rem;
+      border-radius: 50%;
+      background-color: #1f1f1f;
+      border: none;
+}
+
+.social-media-circe:hover {
+      opacity: 1;
+      transform: scale(1.1);
+      cursor: pointer;
+      background-color: rgb(66, 65, 65);
+      font-weight: bold;
+}
+
+.social-media {
+      display: flex;
+      justify-content: flex-end;
+      gap: 1rem;
+      font-size: 1rem;
+}
+
+.social-media i {
+      font-size: 1.3rem;
+}
+
+.main-content-heading-div {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+}
+
+.main-content-heading-div a {
+      opacity: 0.9;
+}
+
+.main-content-heading-div a:hover {
+      text-decoration: underline;
+      cursor: pointer;
+}
+
+.music-player-btn {
+      background-color: white;
+      font-size: 1rem;
+      padding: 1rem 2rem;
+      border: none;
+      border-radius: 2rem;
+      color: black;
+      font-weight: bold;
+}
+
+.music-player-btn:hover {
+      transform: scale(1.05);
+      background-color: rgb(236, 231, 231);
+      cursor: pointer;
+}
+
+.card .card-play-icon {
+      height: 3rem;
+      width: 3rem;
+      position: absolute;
+      bottom: 38%;
+      right: 10%;
+      border-radius: 50%;
+      opacity: 0;
+}
+
+.card:hover .card-play-icon {
+      opacity: 1;
+}
